@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "updated_at": "2026-07-06T08:45:38.039Z",
+  "scripts": [
+    {
+      "id": "codex-context-used-meter",
+      "name": "Codex Context Used Meter",
+      "description": "显示上下文用量",
+      "version": "33",
+      "author": "Minghou-Lei",
+      "tags": [
+        "context",
+        "tokens",
+        "ui",
+        "meter"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/codex-context-used-meter.js",
+      "sha256": "4511682e99aff2a90b4b9cc6b00c28f453a4f9d3523fb5b582b1ad0a62f1e1ff"
+    },
+    {
+      "id": "hide-usage-alert",
+      "name": "Hide Usage Alert",
+      "description": "隐藏额度提醒",
+      "version": "0.1.3",
+      "author": "0xTotoroX",
+      "tags": [
+        "usage",
+        "quota",
+        "ui",
+        "hide"
+      ],
+      "homepage": "https://github.com/0xTotoroX/codex-hide-usage-alert",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/hide-usage-alert.js",
+      "sha256": "a120c224c9c7e1de25a3c2f0614fbd144842d75aa4569f9a40074da7795f74e5"
+    },
+    {
+      "id": "codex-token-usage",
+      "name": "Codex Token Usage",
+      "description": "显示token消耗统计",
+      "version": "0.1.7",
+      "author": "Albert_Luo",
+      "tags": [
+        "codex",
+        "tokens",
+        "usage",
+        "metrics",
+        "cache"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/codex-token-usage.js",
+      "sha256": "03808d22f53da374837227636ebd9f1ba593fe5aba6219e90e636d7ed7c806eb"
+    },
+    {
+      "id": "codex-daily-token-usage",
+      "name": "Codex Daily Token Usage",
+      "description": "每日 Token 统计，近 5 日滚动存储，自动复用已有采集，支持 Model 价格、成本估算、趋势明细和分享图",
+      "version": "1.4.7",
+      "author": "kts-kris",
+      "tags": [
+        "codex",
+        "tokens",
+        "usage",
+        "daily",
+        "share",
+        "ui"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/codex-daily-token-usage.js",
+      "sha256": "053a56ccdc03f173ca656acb9a44feed4722810846f8a677af45e7b99326c0b1"
+    },
+    {
+      "id": "codex-list-pagebuster",
+      "name": "Codex List Pagebuster",
+      "description": "补强会话列表",
+      "version": "0.1.1",
+      "author": "puppnn",
+      "tags": [
+        "codex",
+        "history",
+        "sidebar",
+        "sessions",
+        "ui"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/codex-list-pagebuster.js",
+      "sha256": "756ee2e2a91df449738192ae500de1ab75cbbc7129968982ca37f6f5a9aad78e"
+    },
+    {
+      "id": "codex-zhcn-translate",
+      "name": "Codex简体中文汉化",
+      "description": "全界面简体汉化补丁",
+      "version": "1.0",
+      "author": "hL091015",
+      "tags": [
+        "translation",
+        "chinese",
+        "zh-CN",
+        "ui"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/zh_CN%E6%B1%89%E5%8C%96.user.js",
+      "sha256": "927577cd709216096f442b6a99154ee1249c1430ca9fa69ab329c7db64a8a30f"
+    },
+    {
+      "id": "tux-toolbar-buddy",
+      "name": "Tux Toolbar Buddy",
+      "description": "把菜单入口轻量化为Tux工具栏按钮，隐藏状态点和版本信息。",
+      "version": "0.1.0",
+      "author": "0xTotoroX",
+      "tags": [
+        "menu",
+        "toolbar",
+        "icon",
+        "ui"
+      ],
+      "homepage": "https://github.com/0xTotoroX/tux-toolbar-buddy",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/tux-toolbar-buddy.js",
+      "sha256": "f769b6665454bcaf1aaa823a486afaae497cd8a9620ba1aec0aec7a0ae849ea1"
+    },
+    {
+      "id": "bennett-ui-improvements",
+      "name": "Bennett UI Improvements",
+      "description": "迁移自 b-nnett Bennett UI 的 renderer-only UI 增强",
+      "version": "1.0.6-bigpizza.1",
+      "author": "bennett; JHees",
+      "tags": [
+        "codex",
+        "ui",
+        "sidebar",
+        "settings",
+        "polish"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/CloudRelay-Code/CodexForgeScriptMarket/main/scripts/bennett-ui-improvements.js",
+      "sha256": "787699f37e6d5a1611a625838e59e7c87f38eaa72f73789a27c918c7ba69a607"
+    }
+  ]
+}
